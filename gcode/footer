@@ -1,0 +1,4 @@
+G1 Z100 F720 ; lift nozzle 
+G1 X241 Y170 F3600 ; park
+G4 ; wait
+M84 X Y E ; disable motors

@@ -1,0 +1,14 @@
+M17 ; enable steppers
+
+G90 ; use absolute coordinates
+
+M84 E ; turn off E motor
+
+G28 ; home all without mesh bed Level
+G29 P1 ; invalidate mbl & probe print area
+G29 P1 X0 Y0 W50 H20 C ; probe near purge place
+G29 P3.2 ; interpolate mbl probes
+G29 P3.13 ; extrapolate mbl outside probe area
+G29 A; activate mesh
+
+G1 Z10 F5000; lift nozzle
